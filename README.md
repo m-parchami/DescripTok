@@ -15,9 +15,9 @@ DescripTok: Making Vision Tokens Human-Readable
 </p>
 
 <p align="center">
-<a href="https://m-parchami.github.io/descriptok"><strong>Website</strong></a>
+<a href="https://m-parchami.github.io/DescripTok/"><strong>Website</strong></a>
 ·
-<strong>arXiv</strong> (coming soon)
+<a href="https://arxiv.org/abs/2612.22368"><strong>arXiv</strong></a>
 </p>
 
 ![DescripTok describes every vision token in text and reconstructs the token from that text](assets/teaser.png)
