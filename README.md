@@ -25,5 +25,5 @@ DescripTok: Making Vision Tokens Human-Readable
 
 Our code and models are ready to be released! We are just doing the final internal checks. Please stay tuned :)
 
-[Update on code release]: The person responsible for code approval has unfortunatetly been hard to reach due to holidays, but I hope we can get the final approval by next Monday (January 4th).
-In the meantime, I can send it to you in private if you would like to have it immediately :) Feel free to write to me at amin.parchami@mpi-inf.mpg.de
+**[Update on code release]**: The person responsible for code approval has unfortunatetly been hard to reach due to holidays, but I hope we can get the final approval by next Monday (January 4th).
+In the meantime, I can send it to you in private if you would like to have it immediately :) Feel free to write to me at amin.parchami [at] mpi-inf.mpg.de
